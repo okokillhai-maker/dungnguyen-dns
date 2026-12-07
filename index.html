@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090511"><meta name="description" content="DUNGNGUYEN — Locket Gold DNS Miễn Phí">
+<title>DUNGNGUYEN</title>
+<style>
+:root{--violet:#b879ff;--violet2:#7c2cff;--glass:rgba(23,13,37,.68);--line:rgba(199,143,255,.55)}
+*{box-sizing:border-box}html{min-height:100%;background:#08050e}body{margin:0;min-height:100vh;color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#08050e;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(0,0,0,.48),rgba(4,1,12,.25) 45%,rgba(5,1,12,.78)),url('assets/background.jpeg') center center/cover no-repeat;transform:scale(1.02)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 25%,rgba(0,0,0,.35) 100%)}
+.page{width:min(100% - 28px,620px);min-height:100svh;margin:auto;padding:clamp(24px,6vh,56px) 0 32px;display:flex;flex-direction:column;justify-content:space-between;gap:26px}
+.music-toggle{position:fixed;z-index:5;top:max(14px,env(safe-area-inset-top));left:14px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(202,153,255,.8);background:rgba(22,10,37,.68);color:#fff;display:grid;place-items:center;box-shadow:0 0 18px #9c45ff99, inset 0 0 12px #a75aff44;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);cursor:pointer}
+.music-toggle svg{width:21px;height:21px;fill:currentColor}.music-toggle:active{transform:scale(.94)}
+.brand{text-align:center;padding:10px 8px 0;text-shadow:0 0 9px #b87aff,0 0 24px #8c39ff,0 0 42px #7a22ff}
+.crown{font-size:42px;line-height:1.1;color:#d9b6ff;filter:drop-shadow(0 0 9px #a34dff)}
+h1{font-size:clamp(31px,8vw,55px);font-weight:900;font-style:italic;letter-spacing:-.035em;margin:7px 0 8px;color:#f4eaff;text-shadow:0 2px 0 #8652ca,0 0 12px #b56cff,0 0 28px #812cff;overflow-wrap:anywhere}
+.subtitle{font-size:clamp(13px,3.7vw,19px);letter-spacing:.2em;color:#f0e6ff;text-shadow:0 0 12px #a45bff}
+.decor{display:flex;justify-content:space-between;align-items:center;padding:0 8%;color:#b879ff;font-size:36px;text-shadow:0 0 14px #922cff;min-height:38px}
+.card{position:relative;border:1px solid var(--line);border-radius:28px;padding:24px 18px 20px;background:linear-gradient(135deg,rgba(49,31,67,.72),rgba(14,8,24,.76));box-shadow:0 0 24px rgba(140,55,255,.2),inset 0 0 24px rgba(194,133,255,.08);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);text-align:center}
+.card:before{content:"";position:absolute;inset:5px;border:1px solid rgba(255,255,255,.07);border-radius:22px;pointer-events:none}
+.avatar{width:104px;height:104px;object-fit:cover;object-position:center 42%;border-radius:50%;border:3px solid #c18aff;box-shadow:0 0 18px #a44dff99;margin:-4px auto 12px;display:block}
+.username{font-size:clamp(22px,5vw,29px);font-weight:800;letter-spacing:.02em;margin:0 0 22px;text-shadow:0 0 12px #a65cff66}
+.install{display:flex;align-items:center;justify-content:center;gap:13px;width:100%;min-height:76px;padding:15px 12px;border-radius:999px;text-decoration:none;color:#fff;font-size:clamp(20px,5vw,29px);font-weight:850;background:linear-gradient(105deg,#e0c2ff 0%,#b66aff 45%,#832aff 100%);border:1px solid rgba(255,255,255,.72);box-shadow:0 0 16px #a64dff,0 0 36px #8a2dff99,inset 0 2px 10px #fff8;text-shadow:0 1px 5px #6b20bb;transition:transform .15s}
+.install:active{transform:scale(.98)}.install svg{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.hint{text-align:center;color:#e6d8f6;font-size:12px;line-height:1.55;margin:12px 3px 0;opacity:.82}
+.bottom{text-align:center;color:#c9a8ed;font-size:11px;letter-spacing:.12em;padding-bottom:max(4px,env(safe-area-inset-bottom));text-shadow:0 0 10px #902dff}
+@media(min-height:800px){.page{padding-top:6vh;padding-bottom:3vh}.card{padding:30px 24px 24px}.avatar{width:116px;height:116px}}
+@media(prefers-reduced-motion:no-preference){.music-toggle{animation:pulse 2.8s infinite}@keyframes pulse{50%{box-shadow:0 0 25px #b76affcc,inset 0 0 15px #a75aff66}}}
+</style></head><body>
+<button class="music-toggle" id="musicToggle" aria-label="Phát hoặc tạm dừng nhạc" title="Phát / tạm dừng nhạc">
+<svg id="musicIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"/></svg></button>
+<audio id="bgMusic" src="assets/music.m4a" preload="auto" loop playsinline></audio>
+<main class="page">
+<header class="brand"><div class="crown">♛</div><h1>DUNGNGUYEN</h1><div class="subtitle">Locket Gold DNS Miễn Phí</div></header>
+<div class="decor" aria-hidden="true"><span>♕</span><span>♡</span></div>
+<section class="card" aria-label="Cài đặt DNS"><img class="avatar" src="assets/background.jpeg" alt="Ảnh đại diện"><p class="username">DUNGNGUYEN</p>
+<a class="install" href="assets/DUNGNGUYEN.mobileconfig" download="DUNGNGUYEN.mobileconfig"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg><span>Cài DNS Ngay</span><span aria-hidden="true">›</span></a>
+<p class="hint">Nhấn để tải hồ sơ DNS về iPhone. Sau đó mở Cài đặt để xác nhận cài đặt hồ sơ.</p></section>
+<footer class="bottom">✦ &nbsp; DUNGNGUYEN &nbsp; ✦</footer>
+</main>
+<script>
+const audio=document.getElementById('bgMusic');
+const toggle=document.getElementById('musicToggle');
+const icon=document.getElementById('musicIcon');
+function showState(){icon.innerHTML=audio.paused?'<path d="M8 5v14l11-7z"/>':'<path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"/>';}
+async function startMusic(){try{await audio.play();}catch(e){/* iOS/Safari may block audible autoplay until a user gesture. */}showState();}
+toggle.addEventListener('click',async()=>{if(audio.paused){try{await audio.play();}catch(e){}}else{audio.pause()}showState();});
+audio.addEventListener('play',showState);audio.addEventListener('pause',showState);
+window.addEventListener('load',startMusic,{once:true});
+// Retry after the first interaction anywhere if Safari blocked autoplay.
+let retried=false;document.addEventListener('pointerdown',async()=>{if(!retried&&audio.paused){retried=true;await startMusic();}},{once:true});
+showState();
+</script></body></html>
